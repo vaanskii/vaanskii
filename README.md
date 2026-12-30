@@ -1,138 +1,43 @@
-<p align="left" > <a href="https://github.com/vaanskii"> <img src="https://komarev.com/ghpvc/?username=vaanskii&label=Profile%20views&color=0e75b6&style=flat" alt="vaanskii" /> </a> </p>
-<h1 align="center" >Hi 👋, I'm Giorgi Vanadze</h1>
-<h3 align="center">Crafting Dynamic Interfaces with Versatile Technologies | Georgia-Based Developer</h3>
- 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Giorgi Vanadze, full-stack developer. Web, mobile, desktop and AI."></picture>
 
-<p align="center">  <a href="https://github.com/vaanskii"> <img width="900" height="520" alt="coding" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif" > </a> 
-</p> 
- 
-<br/><br/>
-  
-<table align="center">
-  <tr>
-    <td>🔭</td>
-     <td>I’m currently working on <a href="https://github.com/vaanskii/auto-market">Portfolio</a></td>
-  </tr>
-  <tr> 
-    <td>🌱</td>
-    <td>I’m currently learning <strong>C#</strong></td>
-  </tr>
-  <tr>
-    <td>💬</td>
-    <td>Ask me about <strong>Vue.js, Python, Tailwind CSS, and other...</strong></td>
-  </tr>
-  <tr>
-    <td>📫</td>
-    <td>How to reach me <a href="mailto:giorgivanadze03@gmail.com">giorgivanadze03@gmail.com</a></td>
-  </tr>
-</table>
+I'm a full-stack developer from Georgia. I take products from the first idea to the server: design, web, mobile, desktop and backend.
 
-<br/><br/>
+### Vynic
 
----
+I'm building [Vynic](https://www.vynic.ge), one system that runs a whole restaurant. A waiter sends the order from a phone, the table updates on the desktop POS, and the owner sees the sale right away. Orders keep working even when the internet is down.
 
-<p align="center"> <a href="https://github.com/vaanskii"> <img src="https://raw.githubusercontent.com/Sutil/Sutil/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg" alt="vaanskii" /> </a>
-</p>
+<a href="https://www.vynic.ge"><picture><source media="(max-width: 600px)" srcset="assets/vynic-tall.svg"><img src="assets/vynic-wide.svg" width="100%" alt="Animated drawing inspired by Vynic, with sample data: a waiter sends an order from the phone, the table fills up on the desktop POS, and the owner's phone shows the sale."></picture></a>
 
----
+Built with Flutter, Go, NestJS and PostgreSQL. The code is private.
 
-<p align="center">⚡ Fun fact <strong>Did you know that the first computer virus was created in 1983 by Fred Cohen and was named the 'Virus' experiment? It was designed to demonstrate that a program could infect other programs by attaching itself to them. Talk about a digital bug!</strong></p>
+### More projects
 
-<br/><br/>
-
-<h3 align="center" >Connect with me:</h3>
-<p align="center" >
-  <a href="https://linkedin.com/in/vaanskii" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vaanskii" height="30" width="40" /></a>
-  <a href="https://instagram.com/vaanskii" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vaanskii" height="30" width="40" /></a>
-  <a href="https://stackoverflow.com/users/23345532/vaanskii" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="users/23345532/vaanskii" height="30" width="40" /></a>
-  <a href="https://fb.com/vaanskii" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="vaanskii" height="30" width="40" /></a>
-</p>
-
-<br/><br/>
-
-<h3 align="center">Languages and Tools:</h3>
-<table align="center">
-  <tr>
-    <td style="padding: 10px;">
-      <a href="https://www.python.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-        <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://postman.com" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td style="padding: 10px;">
-      <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-      </a>
-    </td>
-    <td style="padding: 10px;">
-      <a href="https://vuejs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-
-<br/><br/>
-
----
+Most of my other work is private too, so this is only a part of it.
 
 <p align="center">
-  <a href="https://github.com/vaanskii"> <img width="423" src="https://github-readme-streak-stats.herokuapp.com/?user=vaanskii&theme=dark" alt="vaanskii" /> </a>
-  <a href="https://github.com/vaanskii"> <img width="400" src="https://github-readme-stats.vercel.app/api?username=vaanskii&show_icons=true&theme=dark&locale=en" alt="vaanskii" /> </a>
+<a href="https://github.com/vaanskii/vibe-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vibe-architecture-dark.svg"><img src="assets/vibe-architecture-light.svg" width="410" alt="Vibe Architecture: An editor where a floor plan, a 3D model and AI agents all edit the same building. TypeScript, React, Three.js, MCP."></picture></a>
+<a href="https://github.com/vaanskii/MacIsland"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/macisland-dark.svg"><img src="assets/macisland-light.svg" width="410" alt="MacIsland: A Dynamic Island for the Mac notch: Claude usage, music, volume and notifications. Swift, SwiftUI."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-dark.svg"><img src="assets/private-light.svg" width="410" alt="More private work: An online store, a 3D restaurant website, business sites and a reusable login system. NestJS, Next.js, React, Three.js. Private code."></picture>
+<a href="https://github.com/vaanskii/vansify"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vansify-dark.svg"><img src="assets/vansify-light.svg" width="410" alt="Vansify: A social app with profiles, follows and real-time chat over WebSockets. Go, Vue, MySQL."></picture></a>
 </p>
 
+### Skills
 
-<br/><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="100%" alt="Languages: TypeScript, Go, Dart, Python, JavaScript, Swift, SQL, HTML and CSS"></picture>
 
 <p align="center">
-   <a href="https://github.com/vaanskii"><img width="400"  src="https://github-readme-stats.vercel.app/api/top-langs?username=vaanskii&show_icons=true&theme=dark&locale=en&layout=compact" alt="vaanskii" /> </a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-frontend-dark.svg"><img src="assets/skills-frontend-light.svg" width="410" alt="Frontend: React, Next.js, Vue, Three.js, Tailwind CSS, Vite, GSAP, Material UI, React Three Fiber"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-backend-dark.svg"><img src="assets/skills-backend-light.svg" width="410" alt="Backend: NestJS, Node.js, Go, gRPC, Django, Flask, ASP.NET, Socket.IO, RabbitMQ, REST APIs"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-mobile-dark.svg"><img src="assets/skills-mobile-light.svg" width="410" alt="Mobile and desktop: Flutter, Android, Windows, macOS, SwiftUI, Electron, Firebase, Offline-first"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-ai-dark.svg"><img src="assets/skills-ai-light.svg" width="410" alt="AI: Claude Code, Codex, MCP servers, Claude Agent SDK, AI agents in apps"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-data-dark.svg"><img src="assets/skills-data-light.svg" width="410" alt="Data: PostgreSQL, MySQL, SQLite, Redis, Prisma, SQLAlchemy"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-devops-dark.svg"><img src="assets/skills-devops-light.svg" width="410" alt="DevOps and testing: Docker, GitHub Actions, Traefik, Nginx, Linux, Jest, Vitest, Playwright"></picture>
 </p>
 
+<p align="center">
+<a href="https://linkedin.com/in/vaanskii"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="mailto:giorgivanadze03@gmail.com"><img src="assets/link-email.svg" height="36" alt="Email"></a>
+<a href="https://stackoverflow.com/users/23345532/vaanskii"><img src="assets/link-stack-overflow.svg" height="36" alt="Stack Overflow"></a>
+<a href="https://instagram.com/vaanskii"><img src="assets/link-instagram.svg" height="36" alt="Instagram"></a>
+<a href="https://fb.com/vaanskii"><img src="assets/link-facebook.svg" height="36" alt="Facebook"></a>
+</p>
