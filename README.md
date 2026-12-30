@@ -4,7 +4,7 @@ I'm a full-stack developer from Georgia. I take products from the first idea to 
 
 ### Vynic
 
-I'm building [Vynic](https://www.vynic.ge), one system that runs a whole restaurant. A waiter sends the order from a phone, the table updates on the desktop POS, and the owner sees the sale right away. Orders keep working even when the internet is down.
+I'm building [Vynic](https://www.vynic.ge), one system that runs a whole restaurant. Waiters take orders on a phone or in the Windows app, the tables update right away, and the owner sees every sale. Orders keep working even when the internet is down.
 
 <a href="https://www.vynic.ge"><picture><source media="(max-width: 600px)" srcset="assets/vynic-tall.svg"><img src="assets/vynic-wide.svg" width="100%" alt="Animated drawing inspired by Vynic, with sample data: a waiter sends an order from the phone, the table fills up on the desktop POS, and the owner's phone shows the sale."></picture></a>
 
